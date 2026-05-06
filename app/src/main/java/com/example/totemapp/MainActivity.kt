@@ -3,23 +3,17 @@ package com.example.totemapp
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
-import androidx.compose.material3.Text
-import androidx.compose.material3.Button
-import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
-import androidx.compose.runtime.*
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 
-import com.example.totemapp.viewmodel.CartViewModel
-import com.example.totemapp.viewmodel.ProductViewModel
-import com.example.totemapp.ui.screens.StartScreen
-import com.example.totemapp.ui.screens.ProductScreen
 import com.example.totemapp.ui.screens.CartScreen
 import com.example.totemapp.ui.screens.ConfirmationScreen
+import com.example.totemapp.ui.screens.ProductScreen
+import com.example.totemapp.ui.screens.StartScreen
+import com.example.totemapp.viewmodel.CartViewModel
+import com.example.totemapp.viewmodel.ProductViewModel
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
