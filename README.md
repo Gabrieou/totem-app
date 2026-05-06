@@ -13,11 +13,11 @@ O fluxo simula um pedido simples: tela inicial → seleção de produtos → car
 
 [✓] Layout adaptado para uso em totem (botões grandes e centralizados)
 
+[✓] Feedback visual ao adicionar/remover item (Snackbar)
+
 ## Adições Futuras
 
 [] Tela de categorias (Lanches, Bebidas, Acompanhamentos)
-
-[] Feedback visual ao adicionar/remover item (Snackbar)
 
 [] Tela de histórico de pedidos
 
